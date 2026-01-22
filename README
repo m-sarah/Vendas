@@ -1,0 +1,39 @@
+# Dashboard de Vendas – Excel
+
+## 📌 Descrição do Projeto
+Este projeto tem como objetivo a criação de um dashboard de vendas utilizando o Microsoft Excel, com foco na organização, visualização e análise de dados. O dashboard transforma dados brutos em informações visuais claras, facilitando a análise do desempenho de vendas e apoiando a tomada de decisões baseada em dados.
+
+---
+
+## 📂 Estrutura do Projeto
+- `base.xlsx`: base de dados original utilizada para construção do dashboard.
+- `dashboard_vendas.xlsx`: arquivo Excel contendo o dashboard finalizado.
+- `README.md`: documentação do projeto.
+
+---
+
+## 📊 Dashboard
+O dashboard apresenta indicadores visuais que permitem:
+- Análise do volume de vendas
+- Comparação entre categorias/produtos
+- Avaliação do desempenho ao longo do tempo
+- Uso de filtros interativos para exploração dos dados
+
+Foram utilizadas tabelas dinâmicas, gráficos e segmentações de dados para facilitar a interpretação das informações.
+
+---
+
+## 🛠 Ferramentas Utilizadas
+- Microsoft Excel
+
+---
+
+## ▶️ Como Reproduzir
+1. Faça o download do repositório.
+2. Abra o arquivo `dashboard_vendas.xlsx` no Excel.
+3. Utilize os filtros e segmentações para explorar os dados.
+
+---
+
+## 📈 Objetivo
+Demonstrar habilidades em organização de dados, criação de dashboards e visualização de informações para análise de desempenho de vendas.
